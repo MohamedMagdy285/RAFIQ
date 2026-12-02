@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "Backend Developer",
+    "IsActive": true
+  },
+  {
+    "Name": "Frontend Developer",
+    "IsActive": true
+  },
+  {
+    "Name": "Full Stack Developer",
+    "IsActive": true
+  },
+  {
+    "Name": "Mobile App Developer",
+    "IsActive": true
+  },
+  {
+    "Name": "Software Engineer",
+    "IsActive": true
+  },
+  {
+    "Name": "DevOps Engineer",
+    "IsActive": true
+  },
+  {
+    "Name": "Data Engineer",
+    "IsActive": true
+  },
+  {
+    "Name": "Cybersecurity Analyst",
+    "IsActive": false
+  },
+  {
+    "Name": "AI Engineer",
+    "IsActive": true
+  },
+  {
+    "Name": "QA Engineer",
+    "IsActive": false
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "Name": "Programming Fundamentals",
+    "IsActive": true
+  },
+  {
+    "Name": "Web Development",
+    "IsActive": true
+  },
+  {
+    "Name": "Mobile App Development",
+    "IsActive": true
+  },
+  {
+    "Name": "Databases",
+    "IsActive": true
+  },
+  {
+    "Name": "Software Engineering",
+    "IsActive": true
+  },
+  {
+    "Name": "Data Structures and Algorithms",
+    "IsActive": true
+  },
+  {
+    "Name": "DevOps and Cloud Computing",
+    "IsActive": true
+  },
+  {
+    "Name": "Data Engineering",
+    "IsActive": false
+  },
+  {
+    "Name": "Artificial Intelligence and Machine Learning",
+    "IsActive": true
+  },
+  {
+    "Name": "Cybersecurity",
+    "IsActive": false
+  },
+  {
+    "Name": "Software Testing and Quality Assurance",
+    "IsActive": false
+  },
+  {
+    "Name": "UI/UX Design",
+    "IsActive": true
+  },
+  {
+    "Name": "Computer Science Fundamentals",
+    "IsActive": true
+  }
+]

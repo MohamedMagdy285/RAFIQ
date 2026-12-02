@@ -1,0 +1,6 @@
+@RAFIQ.APIs_HostAddress = http://localhost:5296
+
+GET {{RAFIQ.APIs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
